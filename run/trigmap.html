@@ -84,10 +84,9 @@ var blueIcon = new L.Icon({
 	        //OSM tiles attribution and URL
 		var osmLink = '<a href="http://openstreetmap.org">OpenStreetMap</a>.';
 		
-		//Carto tiles attribution and URL
-		var cartoLink = '<a href="http://cartodb.com/attributions">CartoDB</a>.';
-		var cartoURL = ' https://{s}.basemaps.cartocdn.com/rastertiles/voyager_labels_under/{z}/{x}/{y}.png';
-		var cartoAttrib = '&copy; ' + osmLink + ' &copy; ' + cartoLink + MarkerAttrib;
+		//Stadia tiles attribution and URL
+		var stadiaURL = https://tiles.stadiamaps.com/tiles/outdoors/{z}/{x}/{y}{r}.png';
+		var stadiaAttrib = '&copy; <a href="https://stadiamaps.com/attribution/" target="_blank">Stadia Maps</a> &copy; <a href="https://openmaptiles.org/" target="_blank">OpenMapTiles</a> &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a>';
 
 		//TF OpenCycleMap
 		var OCMURL = 'https://tile.thunderforest.com/cycle/{z}/{x}/{y}.png?apikey=45370e8458bb48e0b213a4ed486fe14c';
@@ -100,7 +99,7 @@ var blueIcon = new L.Icon({
 
 		//Creation of map tiles
 		
-		var cartoMap = L.tileLayer(cartoURL, {attribution: cartoAttrib});
+		var stadiaMap = L.tileLayer(stadiaURL, {attribution: stadiaAttrib});
 		var OCMMap = L.tileLayer(OCMURL, {attribution: OCMAttrib});
 		var LScMap = L.tileLayer(LScURL, {attribution: LScAttrib});
 		
